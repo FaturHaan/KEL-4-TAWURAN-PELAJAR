@@ -6,6 +6,38 @@ Tujuan utama dari arsitektur ini adalah menyediakan fondasi kode yang modular, e
 
 ---
 
+## 👥 Identitas Kelompok
+
+- **Kelompok 4**
+- **Kelas:** 2B
+- **Mata Kuliah:** Matematika Diskrit Lanjut
+- **Dosen Pengampu:** Trisna Gelar, S.T., M.Kom.
+
+| No | Nama Anggota | NIM | Peran dalam Kelompok |
+|----|--------------|-----|----------------------|
+| 1  | Arya Nata Adidjaya| 251524039 | Engine dan Visualisasi Graf|
+| 2  | Fatur Hanafi| 251524043 | Engine dan Visualisasi Graf |
+| 3  | Gebby Rizki Aditya | 251524047 | Pengumpul Berita |
+| 4 | Raden Muhammad Zehan Fadillah | 251524061 | Analisis Masalah & Formulasi Graf |
+---
+
+## 🔗 Link Penting
+
+- **Link GitHub:** https://github.com/FaturHaan/KEL-4-TAWURAN-PELAJAR/
+- **Link Video YouTube:** [LINK YOUTUBE]
+
+---
+
+## 📑 Daftar Isi
+
+1. [Arsitektur & Prinsip Desain (SOLID)](#-arsitektur--prinsip-desain-solid)
+2. [Struktur Direktori](#-struktur-direktori-terstandar-strict-layout)
+3. [Cara Menggunakan Scripts & Tests](#️-cara-menggunakan-scripts--tests)
+4. [Contoh Penggunaan & Contoh Output](#-contoh-penggunaan--contoh-output)
+5. [Workflow Alur Kerja Mahasiswa](#-workflow-alur-kerja-mahasiswa)
+
+---
+
 ## 📐 Arsitektur & Prinsip Desain (SOLID)
 
 Arsitektur proyek memisahkan tanggung jawab modul secara tegas sesuai prinsip rekayasa perangkat lunak:
