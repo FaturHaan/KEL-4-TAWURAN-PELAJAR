@@ -582,8 +582,8 @@ def run_server(port: int = 8080):
     server_address = ("0.0.0.0", port)
     httpd = HTTPServer(server_address, GraphDashboardHandler)
     print("=" * 65)
-    print(f"🚀 WEB DASHBOARD TAWURAN PELAJAR AKTIF!")
-    print(f"👉 Akses di browser: http://localhost:{port}")
+    print("WEB DASHBOARD TAWURAN PELAJAR AKTIF!")
+    print(f"Akses di browser: http://localhost:{port}")
     print(f"   (Tekan Ctrl+C di terminal untuk berhenti)")
     print("=" * 65)
     try:
